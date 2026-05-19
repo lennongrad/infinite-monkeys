@@ -1,0 +1,7 @@
+@for(level of getLevelTypes(); track level){
+    <b>{{level.toUpperCase()}}</b> (<i>Lvl. {{monkey.levels[level]}}</i>)
+    <button (click)="monkey.upgradeLevel(level)">Upgrade ({{monkey.getLevelUpgradeCost(level)}} B)</button>
+    <br>
+}
+<br>
+<app-typewriter [data]="monkey.typewriter"></app-typewriter>

@@ -1,0 +1,8 @@
+
+@for (_ of [].constructor(data.getPlaceholderCount()); let index = $index; track index){
+    <div class="letter">.</div>
+}
+@for (letter of getLetters(); let index = $index; track index){
+    <div class="letter" [class.highlight]="indexInWord(index) && data.newWord" [class.highlightOld]="indexInWord(index) && !data.newWord">{{letter}}</div>
+}
+{{data.lastLength}}
